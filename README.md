@@ -4,14 +4,6 @@ A GUI-based **Browser History Extraction Tool** built in Python for Digital Fore
 
 ---
 
-## Team Members
-
-- **Sagar** (`22BSCYS049`)
-- **Bilal Ali** (`22BSCYS050`)
-- **Abdul Raqeeb** (`22BSCYS002`)
-- **Farman Ali** (`22BSCYS017`)
-
-**Subject:** Digital Forensics  
 **Project Type:** GUI-Based Browser History Extraction Tool
 
 ---
